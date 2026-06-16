@@ -1,0 +1,8 @@
+{
+  "name": "se-current-state-generator",
+  "version": "1.0.0",
+  "description": "Transform customer discovery transcripts into evidence-based current-state architecture diagrams, flow explanations, pain points, and FoDE-grounded senior analysis.",
+  "author": { "name": "Louise De Leyritz", "url": "https://github.com/sfc-gh-ldeleyritz" },
+  "skills": "skills",
+  "hooks": "hooks/hooks.json"
+}
